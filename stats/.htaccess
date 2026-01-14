@@ -1,0 +1,7 @@
+AuthName "p2v.omahiot.com statistics"
+AuthType Basic
+AuthUserFile /home/omahiot/domains/p2v.omahiot.com/.stats-htpasswd
+require valid-user
+<Files .stats-htpasswd>
+deny from all
+</Files>
